@@ -1,0 +1,37 @@
+{
+  "name": "@funy/opencode-advanced-plugin",
+  "version": "2.0.0",
+  "description": "Advanced OpenCode plugin with FULL Augment Code capabilities: embeddings, memory, AST analysis, git integration, real-time updates, and code generation",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "node --test",
+    "setup": "npm install && npm run build",
+    "clean": "rm -rf dist node_modules"
+  },
+  "keywords": [
+    "opencode",
+    "ai",
+    "coding-agent",
+    "context-engineering",
+    "glm-4.6",
+    "augment-code",
+    "multi-agent"
+  ],
+  "author": "Funy Team",
+  "license": "MIT",
+  "dependencies": {
+    "@opencode-ai/plugin": "latest",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+
